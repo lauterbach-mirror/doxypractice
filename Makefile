@@ -14,7 +14,7 @@ wheel:
 	pip install --quiet build
 	python -m build --wheel
 
-publish: venv package
+publish:
 	twine check dist/*
 	twine upload dist/*
 
