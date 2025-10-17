@@ -19,7 +19,7 @@ Python version 3.10 or higher is required.
 Use the package manager [pip](https://pip.pypa.io/en/stable/) to install Doxypractice.
 
 ```bash
-pip install doxypractice
+pip install lauterbach-trace32-doxypractice
 ```
 
 ### Usage
