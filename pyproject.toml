@@ -49,7 +49,7 @@ doxypractice = "lauterbach.trace32.doxypractice.__main__:main"
 Homepage = "https://www.lauterbach.com"
 Repository = "https://gitlab.com/lauterbach/doxypractice"
 Issues = "https://support.lauterbach.com/"
-Changelog = "https://gitlab.com/lauterbach/doxypractice/CHANGELOG.md"
+Changelog = "https://gitlab.com/lauterbach/doxypractice/-/blob/release/CHANGELOG.md"
 
 [tool.setuptools.dynamic]
 version = {attr = "lauterbach.trace32.doxypractice.__version__"}
